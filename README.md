@@ -4,7 +4,9 @@ Um roguelike de tower defense em um mundo dark fantasy. Você é o engenheiro: c
 
 **[Baixar a versão mais recente para Windows](https://github.com/chtsilva/disk-defense-downloads/releases/latest)**
 
-O jogo está em desenvolvimento, em português, e esta é uma versão de teste.
+O jogo está em desenvolvimento, e esta é uma versão de teste.
+
+**Línguas:** português, inglês, espanhol, francês, alemão, polonês, russo, chinês simplificado, japonês e coreano. Para trocar, abra **Opções**.
 
 ## Como jogar
 
